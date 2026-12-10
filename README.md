@@ -28,4 +28,4 @@ Additionally, it features an advanced **map-win probability calculator** that an
 Get the latest version of the application, check changelogs, and download the installation files on the official releases page:
 
 👉 **[Download from Releases](../../releases)**
-                         
+                          
